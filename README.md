@@ -1,2 +1,2 @@
 # multitran-parser
-For topic translation queries
+Go CLI tool for translators/editors - Multitran queries / TBA
